@@ -685,6 +685,49 @@ a,button{touch-action:manipulation}
   .ticket .desktop-info{display:block}
 }
 
+
+/* Mobile CTA emphasis and final phone polish — desktop remains unchanged */
+@media (max-width:760px){
+  .ticket{margin:0 0 18px;border-radius:20px;overflow:hidden}
+  .ticket .stub{padding:14px 14px 16px;gap:11px}
+  .ticket .bank-logo,.ticket .alliance-brand,.ticket .inzhur-brand{height:66px;max-height:66px}
+  .ticket .main{padding:15px 14px 17px}
+  .ticket .main h3{font-size:21px;line-height:1.2;margin-bottom:12px}
+  .ticket .mobile-info summary,.ticket .steps-info summary{min-height:54px;font-size:14px}
+  .ticket .cta{
+    position:relative;
+    width:100%;
+    min-height:58px;
+    box-sizing:border-box;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    margin-top:5px;
+    padding:15px 18px;
+    border:1px solid #ffe3a6!important;
+    border-radius:15px;
+    background:linear-gradient(135deg,#ffe39a 0%,#f4c45f 48%,#e6a83c 100%)!important;
+    color:#171714!important;
+    font-size:16px;
+    line-height:1.25;
+    font-weight:850;
+    letter-spacing:.005em;
+    text-align:center;
+    text-decoration:none;
+    box-shadow:0 7px 0 #9b6b22,0 12px 25px rgba(235,181,75,.28),0 0 0 3px rgba(244,196,95,.12);
+    -webkit-tap-highlight-color:transparent;
+    transition:transform .15s ease,filter .15s ease,box-shadow .15s ease;
+  }
+  .ticket .cta::after{content:"↗";font-size:19px;line-height:1;font-weight:900;flex:0 0 auto}
+  .ticket .cta:active{transform:translateY(3px);filter:brightness(.97);box-shadow:0 3px 0 #9b6b22,0 7px 16px rgba(235,181,75,.2)}
+  .ticket .cta:focus-visible{outline:3px solid #fff1c9;outline-offset:4px}
+}
+@media(max-width:380px){
+  .ticket .cta{font-size:15px;padding:14px 12px;min-height:56px}
+  .ticket .stub .amt{font-size:36px}
+}
+
 </style>
 </head>
 <body>
