@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Бонус за картку — реферальні пропозиції банків та Inzhur</title>
-<meta name="claude:search" content="Сайт з реферальними бонусами українських банків. Меню, добірка банків-квитків із сумою винагороди й кроками, блок «Як це працює» та питання й відповіді. Зараз є пропозиції ПУМБ, Alliance, А-Банку та Sense Bank.">
+<title>Бонус за картку — пропозиції банків та Inzhur</title>
+<meta name="claude:search" content="Сайт із бонусними пропозиціями українських банків та Inzhur. Меню, добірка пропозицій із сумами винагороди й умовами, блок «Як це працює» та питання й відповіді. Зараз є пропозиції ПУМБ, Alliance, А-Банку, Sense Bank і monobank.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Onest:wght@400;500;700&display=swap" rel="stylesheet">
@@ -740,7 +740,7 @@ a,button{touch-action:manipulation}
   <div class="hero">
     <div>
       <h1>Бонус за картку: обирай пропозицію та отримуй винагороду</h1>
-      <p class="lead">Каталог реферальних пропозицій банків та інвестиційних програм. Перевіряй умови, виконуй кроки й отримуй бонуси.</p>
+      <p class="lead">Добірка бонусних пропозицій банків та інвестиційних програм. Перевіряй умови, виконуй кроки й отримуй винагороду.</p>
       <a class="btn" href="#banks">Дивитись бонуси</a>
     </div>
     <a class="mini" id="mini" href="#banks" aria-label="Перейти до банків"></a>
@@ -762,7 +762,6 @@ a,button{touch-action:manipulation}
     <h2>Питання</h2>
     <details><summary>Коли прийдуть гроші?</summary><p>У ПУМБ бонус нараховується протягом 31 дня після виконання умов. Потім його виводять на картку в застосунку, це можна зробити протягом 6 місяців.</p></details>
     <details><summary>Чому дали 200 грн, а не 500?</summary><p>500 грн дають за картку з кредитним лімітом. Рішення про ліміт ухвалює банк. Якщо ліміт не встановили, бонус 200 грн.</p></details>
-    <details><summary>Чому автор сайту теж отримує бонус?</summary><p>Посилання реферальні: банк платить і тобі, і тому, хто запросив. Для тебе умови не змінюються.</p></details>
     <details><summary>Це безпечно?</summary><p>Посилання веде на офіційний застосунок банку, а ідентифікацію ти проходиш сам. Нікому не передавай паспорт і доступ до «Дії».</p></details>
   </section>
 
@@ -795,11 +794,11 @@ var BANKS=[
   ink:"#fff0ea",
   age:"14+",
   ageNote:"картка без ліміту з 14, кредитна з 18. Вік перевіряй в застосунку",
-  sub:"Картка для нового клієнта. Запрошувати друзів можна без обмежень.",
+  sub:"Картка для нового клієнта.",
   amounts:[{big:'<span class="pre">до</span>500 ₴',label:"картка з кредитним лімітом"}],
   facts:["500 грн — за картку з кредитним лімітом, 200 грн — якщо ліміт не встановлено. Рішення про ліміт ухвалює банк","Акція діє до 23 грудня 2026","Потрібна одна оплата від 100 грн протягом 2 місяців після переходу за посиланням","Підходять оплата товарів і послуг, комуналка через пошук постачальника та поповнення телефону в застосунку. Оплата за реквізитами не зараховується","Бонус нараховується протягом 31 дня, виводиться на картку в застосунку протягом 6 місяців. Банк утримує податки","Потрібні паспорт та ІПН"],
   stepsTitle:"Що зробити, щоб отримати до 500 грн",
-  steps:["Відкрий реферальне посилання і встанови застосунок ПУМБ","Зареєструйся та пройди дистанційну ідентифікацію (паспорт та ІПН, зручно через «Дію»)","Оформи картку «ВСЕМОЖУ Online» і підпиши договір","Оплати у застосунку послугу, комуналку або поповни телефон від 100 грн","Дочекайся нарахування бонусу (до 31 дня) у розділі «Запрошуйте в ПУМБ» у профілі","Натисни «Вивести» і обери картку, на яку отримати гроші"],
+  steps:["Перейди за посиланням пропозиції та встанови застосунок ПУМБ","Зареєструйся та пройди дистанційну ідентифікацію (паспорт та ІПН, зручно через «Дію»)","Оформи картку «ВСЕМОЖУ Online» і підпиши договір","Оплати у застосунку послугу, комуналку або поповни телефон від 100 грн","Дочекайся нарахування бонусу (до 31 дня) у розділі «Запрошуйте в ПУМБ» у профілі","Натисни «Вивести» і обери картку, на яку отримати гроші"],
   cta:"Отримати до 500 грн",
   href:"https://pumb.onelink.me/Jrxy/0dynb3l4"
 },
@@ -812,7 +811,7 @@ var BANKS=[
   ageNote:"мінімальний вік для оформлення картки — 14 років",
   facts:["Бонус 200 грн приходить після активації картки","«Стартова» — кредитна картка, тому відкривай її, лише якщо розумієш умови кредиту","Випуск і обслуговування картки безкоштовні"],
   stepsTitle:"Що зробити, щоб отримати 200 грн",
-  steps:["Встанови застосунок Alliance за реферальним посиланням і зареєструйся","Оформи картку «Стартова»","Активуй картку, і 200 грн прийдуть бонусом"],
+  steps:["Перейди за посиланням пропозиції, встанови застосунок Alliance та зареєструйся","Оформи картку «Стартова»","Активуй картку, і 200 грн прийдуть бонусом"],
   cta:"Отримати 200 грн",
   href:"https://alb.ua/r/Psv-PwA"
 },
@@ -821,20 +820,20 @@ var BANKS=[
   logo:"data:image/png;base64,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",
   color:"#00c96b",
   ink:"#073b28",
-  sub:"Реферальна пропозиція для запрошення друга до А-Банку.",
-  amounts:[{big:"100 ₴",label:"кешбек тобі та запрошеному другу"}],
+  sub:"Пропозиція А-Банку для нових клієнтів.",
+  amounts:[{big:"100 ₴",label:"кешбек на картку"}],
   age:"14+",
   ageNote:"мінімальний вік для оформлення картки",
   facts:[
-    "За умовами, показаними на скриншоті, ви обоє отримуєте по 100 грн кешбеку",
-    "Друг має відкрити картку А-Банку за твоїм реферальним посиланням",
+    "Новий клієнт може отримати 100 грн кешбеку після виконання умов пропозиції",
+    "Для участі потрібно відкрити картку А-Банку через посилання цієї пропозиції",
     "Додаткові вимоги та строки зарахування перевір у застосунку А-Банку перед оформленням"
   ],
   stepsTitle:"Як отримати 100 грн кешбеку",
   steps:[
-    "Надішли другу своє реферальне посилання А-Банку",
-    "Друг переходить за посиланням і відкриває картку банку",
-    "Після виконання умов реферальної пропозиції ви обоє маєте отримати по 100 грн кешбеку"
+    "Перейди за посиланням пропозиції та відкрий картку А-Банку",
+    "Заверши оформлення картки й виконай умови, зазначені в застосунку",
+    "Після підтвердження участі очікуй нарахування 100 грн кешбеку згідно з правилами банку"
   ],
   cta:"Отримати 100 грн",
   href:"https://link.a-bank.com.ua/Sv73on87"
@@ -844,20 +843,20 @@ var BANKS=[
   logo:"data:image/svg+xml;base64," + btoa('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 150"><rect width="520" height="150" rx="18" fill="#fff"/><text x="260" y="103" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="104" font-weight="700" letter-spacing="-5" fill="#e5233f">sense</text></svg>'),
   color:"#e5233f",
   ink:"#4b1420",
-  sub:"Реферальна пропозиція Sense SuperApp для нових клієнтів.",
+  sub:"Бонусна пропозиція Sense SuperApp для нових клієнтів.",
   amounts:[{big:"100 грн",label:"бонусами Cash’u Club"}],
   age:"14+",
   facts:[
-    "Новий клієнт від 14 років може отримати 100 бонусів Cash’u Club за реферальним запрошенням та виконанням умов програми",
+    "Новий клієнт від 14 років може отримати 100 бонусів Cash’u Club після виконання умов програми",
     "Для обміну 100 бонусів потрібна одна покупка на суму від 2 до 77 грн за останні 30 днів. Повернення стане доступним приблизно через 5 робочих днів",
     "Покупка стає доступною для повернення орієнтовно через 5 робочих днів після здійснення. Після цього накопичені бонуси можна обміняти на гроші в межах доступної суми",
     "Можна використовувати інші відповідні покупки, доки є бонусний баланс. Умови доступності конкретної покупки перевіряй у Sense SuperApp"
   ],
   stepsTitle:"Як отримати та обміняти бонуси",
   steps:[
-    "Перейди за реферальним посиланням і встанови Sense SuperApp",
+    "Перейди за посиланням пропозиції та встанови Sense SuperApp",
     "Зареєструйся та відкрий картку, що бере участь у Cash’u Club",
-    "Виконай умови реферальної пропозиції та дочекайся нарахування бонусів",
+    "Виконай умови пропозиції та дочекайся нарахування бонусів",
     "Зроби одну покупку карткою на суму від 2 до 77 грн і зачекай приблизно 5 робочих днів",
     "Приблизно через 5 робочих днів перевір покупку в розділі обміну бонусів та обміняй доступну суму на гроші"
   ],
@@ -871,18 +870,18 @@ var BANKS=[
   ageNote:"перевір вікові умови в банку",
   color:"#202124",
   ink:"#ffffff",
-  sub:"Реферальна пропозиція monobank для нових клієнтів.",
+  sub:"Бонусна пропозиція monobank для нових клієнтів.",
   amounts:[{big:"100 ₴",label:"кешбеку на рахунок"}],
   facts:[
-    "За реферальною пропозицією новий клієнт і той, хто запросив його, отримують по 100 грн кешбеку на рахунок",
+    "Новий клієнт може отримати 100 грн кешбеку на рахунок після виконання умов пропозиції",
     "Щоб отримати винагороду, відкрий посилання на смартфоні, встанови застосунок і відкрий картку monobank",
     "Винагорода нараховується на рахунок кешбеку, а не як гарантована готівкова виплата. Перед участю перевір актуальні умови в monobank"
   ],
   stepsTitle:"Як отримати 100 грн кешбеку",
   steps:[
-    "Відкрий реферальне посилання на своєму смартфоні та встанови застосунок monobank",
+    "Перейди за посиланням пропозиції на своєму смартфоні та встанови застосунок monobank",
     "Зареєструйся в застосунку та пройди оформлення картки",
-    "Активуй картку — за умовами реферальної пропозиції ти й той, хто запросив, отримаєте по 100 грн кешбеку на рахунок"
+    "Активуй картку та виконай умови пропозиції. Після підтвердження участі очікуй нарахування кешбеку на рахунок"
   ],
   cta:"Отримати 100 грн кешбеку",
   href:"https://monobank.ua/r/aa5d5X"
@@ -894,21 +893,21 @@ var BANKS=[
   ageNote:"для осіб до 18 років діють окремі умови відкриття рахунку",
   color:"#26234b",
   ink:"#f2efff",
-  sub:"Реферальна програма інвестиційної компанії Inzhur.",
+  sub:"Програма Inzhur для нових учасників.",
   amounts:[{big:"Сертифікати на суму ≈ 230 ₴",label:""}],
   facts:[
-    "За офіційними умовами, новий учасник і той, хто запросив його, отримують по 20 подарункових сертифікатів фонду Inzhur REIT",
-    "Сертифікати нараховуються протягом 1 робочого дня після реєстрації за реферальним посиланням і проходження верифікації",
+    "Новий учасник може отримати 20 подарункових сертифікатів фонду Inzhur REIT після виконання умов програми",
+    "Сертифікати нараховуються протягом 1 робочого дня після реєстрації через посилання пропозиції та проходження верифікації",
     "Сертифікати фонду є інвестиційним продуктом, а не грошима на картці. Дохідність і вартість інвестицій не гарантовані. Перед рішенням ознайомся з документами фонду, ризиками та вимогами до віку й участі"
   ],
-  stepsTitle:"Як працює реферальна програма",
+  stepsTitle:"Як отримати сертифікати",
   steps:[
     "Ознайомся з офіційними умовами та документами Inzhur",
-    "Якщо відповідаєш вимогам компанії, зареєструйся за реферальним посиланням",
+    "Якщо відповідаєш вимогам компанії, зареєструйся через посилання пропозиції",
     "Пройди верифікацію",
     "Після успішної верифікації сертифікати мають нарахувати протягом 1 робочого дня"
   ],
-  cta:"Переглянути реферальну пропозицію",
+  cta:"Переглянути пропозицію Inzhur",
   href:"https://www.inzhur.reit/r/2ta-FrdGmx5uSsb_xZxky"
 }
 ];
